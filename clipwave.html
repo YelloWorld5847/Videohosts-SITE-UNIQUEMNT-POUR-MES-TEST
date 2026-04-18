@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>ClipWave – Trending Viral Videos &amp; Free Clips Online</title>
+<meta name="description" content="Discover today's most viral videos, trending clips, and free video content. ClipWave surfaces the best videos before everyone else."/>
+<meta name="keywords" content="viral videos, trending clips, free videos online, funny videos, viral clips 2025"/>
+<meta property="og:title" content="ClipWave – Trending Viral Videos &amp; Free Clips Online"/>
+<meta property="og:description" content="Discover today's most viral videos before everyone else."/>
+<meta property="og:type" content="website"/>
+<link rel="canonical" href="https://clipwave.com/"/>
+<style>
+/* ── TOKENS ──────────────────────────────────────────────── */
+:root{
+  --bg:#ffffff;--bg2:#f8fafc;--bg3:#f1f5f9;
+  --text:#0f172a;--text2:#475569;--text3:#94a3b8;
+  --accent:#ef4444;--accent2:#dc2626;
+  --card:#ffffff;--border:#e2e8f0;
+  --nav-bg:rgba(255,255,255,0.92);
+  --shadow:0 2px 12px rgba(0,0,0,.08);
+  --shadow-hover:0 8px 32px rgba(0,0,0,.16);
+  --radius:12px;--radius-sm:8px;
+  --font:'Segoe UI',system-ui,-apple-system,sans-serif;
+  --transition:0.22s cubic-bezier(.4,0,.2,1);
+}
+html.dark{
+  --bg:#0f172a;--bg2:#1e293b;--bg3:#1e293b;
+  --text:#f8fafc;--text2:#cbd5e1;--text3:#64748b;
+  --card:#1e293b;--border:#334155;
+  --nav-bg:rgba(15,23,42,0.94);
+  --shadow:0 2px 12px rgba(0,0,0,.4);
+  --shadow-hover:0 8px 32px rgba(0,0,0,.6);
+}
+
+/* ── RESET ───────────────────────────────────────────────── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.5;transition:background var(--transition),color var(--transition)}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{cursor:pointer;font-family:inherit;border:none;background:none}
+ul{list-style:none}
+
+/* ── LAYOUT ──────────────────────────────────────────────── */
+.container{max-width:1280px;margin:0 auto;padding:0 16px}
+@media(min-width:768px){.container{padding:0 24px}}
+@media(min-width:1024px){.container{padding:0 40px}}
+
+/* ── NAV ─────────────────────────────────────────────────── */
+#nav{
+  position:sticky;top:0;z-index:100;
+  background:var(--nav-bg);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
+  transition:background var(--transition);
+}
+.nav-inner{
+  display:flex;align-items:center;gap:8px;
+  height:58px;
+}
+.logo{
+  display:flex;align-items:center;gap:6px;
+  font-size:1.35rem;font-weight:800;letter-spacing:-0.5px;
+  color:var(--text);flex-shrink:0;
+}
+.logo-mark{
+  width:32px;height:32px;border-radius:8px;
+  background:var(--accent);
+  display:flex;align-items:center;justify-content:center;
+  color:#fff;font-size:1rem;font-weight:900;
+}
+.nav-links{
+  display:none;gap:2px;margin-left:16px;
+}
+@media(min-width:768px){.nav-links{display:flex}}
+.nav-links a{
+  padding:6px 12px;border-radius:6px;font-size:.875rem;
+  font-weight:500;color:var(--text2);
+  transition:background var(--transition),color var(--transition);
+}
+.nav-links a:hover{background:var(--bg3);color:var(--text)}
+.nav-right{display:flex;align-items:center;gap:8px;margin-left:auto}
+.icon-btn{
+  width:36px;height:36px;border-radius:8px;
+  display:flex;align-items:center;justify-content:center;
+  color:var(--text2);font-size:1.1rem;
+  transition:background var(--transition),color var(--transition);
+}
+.icon-btn:hover{background:var(--bg3);color:var(--text)}
+.hamburger{display:flex;flex-direction:column;gap:4px;padding:8px;width:36px;height:36px;justify-content:center}
+.hamburger span{height:2px;background:var(--text2);border-radius:2px;transition:var(--transition)}
+@media(min-width:768px){.hamburger{display:none}}
+.mobile-menu{
+  display:none;flex-direction:column;gap:2px;
+  padding:8px 16px 12px;background:var(--nav-bg);
+  border-bottom:1px solid var(--border);
+}
+.mobile-menu.open{display:flex}
+.mobile-menu a{
+  padding:10px 12px;border-radius:6px;font-size:.95rem;
+  font-weight:500;color:var(--text2);
+  transition:background var(--transition),color var(--transition);
+}
+.mobile-menu a:hover{background:var(--bg3);color:var(--text)}
+
+/* ── HERO ────────────────────────────────────────────────── */
+#hero{
+  background:linear-gradient(135deg,#0f172a 0%,#1e293b 50%,#1a1028 100%);
+  padding:64px 0 48px;position:relative;overflow:hidden;
+}
+#hero::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(239,68,68,.18),transparent);
+  pointer-events:none;
+}
+.hero-content{position:relative;text-align:center}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:6px;
+  background:rgba(239,68,68,.15);border:1px solid rgba(239,68,68,.3);
+  color:#ef4444;font-size:.78rem;font-weight:700;letter-spacing:.08em;
+  text-transform:uppercase;padding:4px 12px;border-radius:99px;
+  margin-bottom:20px;
+}
+.hero-title{
+  font-size:clamp(2rem,6vw,3.8rem);font-weight:900;
+  letter-spacing:-1.5px;line-height:1.1;
+  color:#f8fafc;margin-bottom:12px;
+}
+.hero-title span{color:var(--accent)}
+.hero-tagline{
+  font-size:clamp(.95rem,2vw,1.15rem);color:#94a3b8;
+  margin-bottom:32px;
+}
+.search-bar{
+  display:flex;gap:0;max-width:560px;margin:0 auto 0;
+  background:#fff;border-radius:12px;overflow:hidden;
+  box-shadow:0 4px 24px rgba(0,0,0,.3);
+}
+.search-bar input{
+  flex:1;padding:14px 16px;border:none;outline:none;
+  font-size:.95rem;font-family:inherit;color:#0f172a;
+  background:transparent;
+}
+.search-bar button{
+  background:var(--accent);color:#fff;
+  padding:0 22px;font-weight:700;font-size:.9rem;
+  letter-spacing:.02em;transition:background var(--transition);
+}
+.search-bar button:hover{background:var(--accent2)}
+
+/* ── AD ZONE ─────────────────────────────────────────────── */
+.ad-zone{
+  border:2px dashed var(--border);border-radius:var(--radius);
+  background:var(--bg2);color:var(--text3);
+  display:flex;align-items:center;justify-content:center;
+  font-size:.78rem;font-weight:600;letter-spacing:.06em;
+  text-transform:uppercase;
+}
+.ad-zone-leaderboard{height:90px;margin:20px 0}
+.ad-zone-rectangle{height:250px}
+@media(min-width:1024px){.ad-zone-sidebar{height:600px}}
+
+/* ── SECTION HEADER ──────────────────────────────────────── */
+.section{padding:40px 0}
+.section-header{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-bottom:22px;flex-wrap:wrap;gap:8px;
+}
+.section-title{
+  font-size:1.3rem;font-weight:800;letter-spacing:-0.3px;
+  display:flex;align-items:center;gap:8px;
+}
+.view-all{
+  font-size:.82rem;font-weight:600;color:var(--accent);
+  padding:5px 14px;border:1.5px solid var(--accent);border-radius:6px;
+  transition:background var(--transition),color var(--transition);
+}
+.view-all:hover{background:var(--accent);color:#fff}
+
+/* ── VIDEO CARD ──────────────────────────────────────────── */
+.card{
+  background:var(--card);border-radius:var(--radius);
+  border:1px solid var(--border);overflow:hidden;
+  transition:transform var(--transition),box-shadow var(--transition);
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-3px) scale(1.015);box-shadow:var(--shadow-hover)}
+.card:hover .play-btn{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.thumb{
+  position:relative;aspect-ratio:16/9;overflow:hidden;
+  flex-shrink:0;
+}
+.thumb-bg{
+  width:100%;height:100%;
+  transition:transform var(--transition);
+}
+.card:hover .thumb-bg{transform:scale(1.04)}
+.duration{
+  position:absolute;bottom:7px;right:7px;
+  background:rgba(0,0,0,.78);color:#fff;
+  font-size:.7rem;font-weight:700;padding:2px 6px;border-radius:4px;
+  letter-spacing:.02em;
+}
+.play-btn{
+  position:absolute;top:50%;left:50%;
+  transform:translate(-50%,-50%) scale(0.88);
+  width:46px;height:46px;border-radius:50%;
+  background:rgba(239,68,68,.92);color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.1rem;opacity:0;
+  transition:opacity var(--transition),transform var(--transition);
+  pointer-events:none;
+}
+.card-body{padding:12px}
+.card-meta-top{
+  display:flex;align-items:flex-start;gap:10px;
+}
+.avatar{
+  width:34px;height:34px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:.7rem;font-weight:800;color:#fff;flex-shrink:0;
+  margin-top:2px;
+}
+.card-info{flex:1;min-width:0}
+.card-title{
+  font-size:.9rem;font-weight:700;line-height:1.3;
+  color:var(--text);
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;
+  overflow:hidden;margin-bottom:5px;
+}
+.card-title a:hover{color:var(--accent)}
+.card-sub{font-size:.75rem;color:var(--text3);line-height:1.5}
+.card-sub span{color:var(--text2)}
+
+/* ── GRIDS ───────────────────────────────────────────────── */
+.grid-4{
+  display:grid;gap:16px;
+  grid-template-columns:repeat(2,1fr);
+}
+@media(min-width:640px){.grid-4{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1024px){.grid-4{grid-template-columns:repeat(4,1fr)}}
+
+/* Horizontal scroll */
+.hscroll-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:8px}
+.hscroll-wrap::-webkit-scrollbar{height:4px}
+.hscroll-wrap::-webkit-scrollbar-track{background:var(--bg3);border-radius:2px}
+.hscroll-wrap::-webkit-scrollbar-thumb{background:var(--border);border-radius:2px}
+.hscroll{display:flex;gap:16px;width:max-content}
+.hscroll .card{width:240px;flex-shrink:0}
+@media(min-width:640px){.hscroll .card{width:280px}}
+
+/* Masonry-like stagger */
+.grid-fresh{
+  display:grid;gap:16px;
+  grid-template-columns:repeat(2,1fr);
+}
+@media(min-width:640px){.grid-fresh{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1024px){.grid-fresh{grid-template-columns:repeat(4,1fr)}}
+.grid-fresh .card:nth-child(3n+2){margin-top:20px}
+
+/* ── CATEGORIES ──────────────────────────────────────────── */
+.cat-grid{
+  display:flex;flex-wrap:wrap;gap:10px;
+}
+.cat-chip{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:8px 16px;border-radius:99px;
+  font-size:.85rem;font-weight:600;
+  border:1.5px solid var(--border);
+  color:var(--text2);background:var(--bg2);
+  transition:background var(--transition),color var(--transition),border-color var(--transition),transform var(--transition);
+  white-space:nowrap;
+}
+.cat-chip:hover{
+  background:var(--accent);color:#fff;
+  border-color:var(--accent);transform:translateY(-2px);
+}
+
+/* ── NEWSLETTER ──────────────────────────────────────────── */
+#newsletter{
+  background:linear-gradient(135deg,var(--accent) 0%,#b91c1c 100%);
+  padding:48px 0;
+}
+.newsletter-inner{text-align:center}
+.newsletter-inner h2{
+  font-size:clamp(1.4rem,3vw,2rem);font-weight:900;
+  color:#fff;margin-bottom:8px;letter-spacing:-0.5px;
+}
+.newsletter-inner p{color:rgba(255,255,255,.8);margin-bottom:24px}
+.email-form{
+  display:flex;gap:0;max-width:420px;margin:0 auto;
+  background:#fff;border-radius:10px;overflow:hidden;
+}
+.email-form input{
+  flex:1;padding:13px 14px;border:none;outline:none;
+  font-family:inherit;font-size:.9rem;color:#0f172a;background:transparent;
+}
+.email-form button{
+  background:#0f172a;color:#fff;
+  padding:0 20px;font-weight:700;font-size:.85rem;
+  transition:background var(--transition);
+}
+.email-form button:hover{background:#1e293b}
+
+/* ── SIDEBAR LAYOUT (desktop) ────────────────────────────── */
+.with-sidebar{
+  display:grid;gap:32px;
+}
+@media(min-width:1024px){
+  .with-sidebar{grid-template-columns:1fr 300px}
+}
+.sidebar-ad{display:none}
+@media(min-width:1024px){.sidebar-ad{display:block}}
+
+/* ── LOAD MORE ───────────────────────────────────────────── */
+.load-more-wrap{text-align:center;margin-top:24px}
+.btn-load{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:11px 28px;border-radius:8px;
+  background:var(--bg2);color:var(--text);
+  border:1.5px solid var(--border);
+  font-weight:700;font-size:.9rem;
+  transition:background var(--transition),transform var(--transition);
+}
+.btn-load:hover{background:var(--bg3);transform:translateY(-1px)}
+
+/* ── HIDDEN (search filter) ──────────────────────────────── */
+.card[hidden]{display:none!important}
+
+/* ── FOOTER ──────────────────────────────────────────────── */
+footer{
+  background:var(--bg2);border-top:1px solid var(--border);
+  padding:40px 0 24px;
+}
+.footer-grid{
+  display:grid;gap:28px;
+  grid-template-columns:repeat(2,1fr);
+  margin-bottom:32px;
+}
+@media(min-width:640px){.footer-grid{grid-template-columns:repeat(4,1fr)}}
+.footer-col h4{
+  font-size:.82rem;font-weight:800;letter-spacing:.07em;
+  text-transform:uppercase;color:var(--text3);margin-bottom:12px;
+}
+.footer-col a{
+  display:block;font-size:.85rem;color:var(--text2);
+  margin-bottom:8px;transition:color var(--transition);
+}
+.footer-col a:hover{color:var(--accent)}
+.footer-bottom{
+  border-top:1px solid var(--border);padding-top:20px;
+  display:flex;align-items:center;justify-content:space-between;
+  flex-wrap:wrap;gap:8px;
+}
+.footer-bottom p{font-size:.78rem;color:var(--text3)}
+
+/* ── ANIMATIONS ──────────────────────────────────────────── */
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(20px)}
+  to{opacity:1;transform:translateY(0)}
+}
+.fade-up{animation:fadeUp .45s ease both}
+.fade-up-d1{animation-delay:.06s}
+.fade-up-d2{animation-delay:.12s}
+.fade-up-d3{animation-delay:.18s}
+</style>
+</head>
+<body>
+
+<!-- ── NAV ─────────────────────────────────────────────────── -->
+<nav id="nav">
+  <div class="container nav-inner">
+    <a href="#" class="logo">
+      <div class="logo-mark">▶</div>
+      ClipWave
+    </a>
+    <ul class="nav-links">
+      <li><a href="#trending">🔥 Trending</a></li>
+      <li><a href="#most-watched">👁 Most Watched</a></li>
+      <li><a href="#categories">Categories</a></li>
+      <li><a href="#fresh">⚡ Fresh</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="icon-btn" id="searchToggle" aria-label="Search" title="Search">🔍</button>
+      <button class="icon-btn" id="darkToggle" aria-label="Toggle dark mode" title="Dark mode">🌙</button>
+      <button class="hamburger" id="menuToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#trending">🔥 Trending</a>
+    <a href="#most-watched">👁 Most Watched</a>
+    <a href="#categories">Categories</a>
+    <a href="#fresh">⚡ Fresh Uploads</a>
+  </div>
+</nav>
+
+<!-- ── HERO ─────────────────────────────────────────────────── -->
+<section id="hero">
+  <div class="container hero-content fade-up">
+    <div class="hero-eyebrow">🔴 Live trending</div>
+    <h1 class="hero-title">Catch Every<br/><span>Viral Wave.</span></h1>
+    <p class="hero-tagline">Trending clips, viral hits, and fresh uploads — before everyone else.</p>
+    <div class="search-bar" id="searchBar">
+      <input type="text" id="searchInput" placeholder="Search videos, channels, topics…" aria-label="Search videos"/>
+      <button type="button">Search</button>
+    </div>
+  </div>
+</section>
+
+<!-- Ad: Below hero -->
+<div class="container">
+  <div class="ad-zone ad-zone-leaderboard">Advertisement</div>
+</div>
+
+<!-- ── TRENDING ──────────────────────────────────────────────── -->
+<section class="section" id="trending">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">🔥 Trending Now</h2>
+      <a href="#" class="view-all">View All</a>
+    </div>
+    <div class="grid-4" id="trendingGrid">
+
+      <div class="card" data-title="Crazy Basketball Trick Shots You Won't Believe">
+        <div class="thumb">
+          <div class="thumb-bg" style="background:linear-gradient(135deg,#f59e0b,#ef4444)"></div>
+          <div class="duration">3:47</div>
+          <div class="play-btn">▶</div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta-top">
+            <div class="avatar" style="background:#f59e0b">HH</div>
+            <div class="card-info">
+              <p class="card-title"><a href="#">Crazy Basketball Trick Shots You Won't Believe</a></p>
+              <div class="card-sub"><span>HoopHeroes</span><br/>4.2M views · 2 days ago</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-title="Dog Learns to Say 'I Love You' on Camera">
+        <div class="thumb">
+          <div class="thumb-bg" style="background:linear-gradient(135deg,#8b5cf6,#ec4899)"></div>
+          <div class="duration">2:11</div>
+          <div class="play-btn">▶</div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta-top">
+            <div class="avatar" style="background:#8b5cf6">PW</div>
+            <div class="card-info">
+              <p class="card-title"><a href="#">Dog Learns to Say 'I Love You' on Camera</a></p>
+              <div class="card-sub"><span>PawWorld</span><br/>11.7M views · 1 day ago</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-title="Chef Tries Every State's Most Famous Dish in 24 Hours">
+        <div class="thumb">
+          <div class="thumb-bg" style="background:linear-gradient(135deg,#10b981,#0ea5e9)"></div>
+          <div class="duration">18:33</div>
+          <div class="play-btn">▶</div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta-top">
+            <div class="avatar" style="background:#10b981">FK</div>
+            <div class="card-info">
+              <p class="card-title"><a href="#">Chef Tries Every State's Most Famous Dish in 24 Hours</a></p>
+              <div class="card-sub"><span>FoodKing</span><br/>3.1M views · 3 days ago</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-title="AI Robot Beats World Chess Champion in 12 Moves">
+        <div class="thumb">
+          <div class="thumb-bg" style="background:linear-gradient(135deg,#0ea5e9,#6366f1)"></div>
+          <div class="duration">9:05</div>
+          <div class="play-btn">▶</div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta-top">
+            <div class="avatar" style="background:#6366f1">TM</div>
+            <div class="card-info">
+              <p class="card-title"><a href="#">AI Robot Beats World Chess Champion in 12 Moves</a></p>
+              <div class="card-sub"><span>TechMania</span><br/>6.8M views · 4 hours ago</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-title="Skydiver Films Lightning Strike From Inside the Cloud">
+        <div class="thumb">
+          <div class="thumb-bg" style="background:linear-gradient(135deg,#f97316,#facc15)"></div>
+          <div class="duration">5:22</div>
+          <div class="play-btn">▶</div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta-top">
+            <div class="avatar" style="background:#f97316">XA</div>
+            <div class="card-info">
+              <p class="card-title"><a href="#">Skydiver Films Lightning Strike From Inside the Cloud</a></p>
+              <div class="card-sub"><span>XtremeAir</span><br/>8.5M views · 5 days ago</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-title="Mom's Reaction to Son's Surprise Military Homecoming">
+        <div class="thumb">
+          <div class="thumb-bg" style="background:linear-gradient(135deg,#ec4899,#f43f5e)"></div>
+          <div class="duration">4:58</div>
+          <div class="play-btn">▶</div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta-top">
+            <div class="avatar" style="background:#ec4899">HM</div>
+            <div class="card-info">
+              <p class="card-title"><a href="#">Mom's Reaction to Son's Surprise Military Homecoming</a></p>
+              <div class="card-sub"><span>HeartMoments</span><br/>22M views · 1 week ago</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-title="Guy Builds Working Iron Man Suit for $3,000">
+        <div class="thumb">
+          <div class="thumb-bg" style="background:linear-gradient(135deg,#ef4444,#78716c)"></div>
+          <div class="duration">24:19</div>
+          <div class="play-btn">▶</div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta-top">
+            <div class="avatar" style="background:#78716c">DL</div>
+            <div class="card-info">
+              <p class="card-title"><a href="#">Guy Builds Working Iron Man Suit for $3,000</a></p>
+              <div class="card-sub"><span>DIYLab</span><br/>14.2M views · 3 days ago</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-title="First-Time Skier Accidentally Goes Off 80ft Ramp">
+        <div class="thumb">
+          <div class="thumb-bg" style="background:linear-gradient(135deg,#22d3ee,#3b82f6)"></div>
+          <div class="duration">1:44</div>
+          <div class="play-btn">▶</div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta-top">
+            <div class="avatar" style="background:#22d3ee">SL</div>
+            <div class="card-info">
+              <p class="card-title"><a href="#">First-Time Skier Accidentally Goes Off 80ft Ramp</a></p>
+              <div class="card-sub"><span>SnowLaughs</span><br/>31M views · 2 days ago</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Ad: Between Trending and Most Watched -->
+<div class="container">
+  <div class="ad-zone ad-zone-leaderboard">Advertisement</div>
+</div>
+
+<!-- ── MOST WATCHED ───────────────────────────────────────────── -->
+<section class="section" id="most-watched" style="background:var(--bg2)">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">👁 Most Watched This Week</h2>
+      <a href="#" class="view-all">View All</a>
+    </div>
+    <div class="hscroll-wrap">
+      <div class="hscroll">
+
+        <div class="card">
+          <div class="thumb">
+            <div class="thumb-bg" style="background:linear-gradient(135deg,#7c3aed,#db2777)"></div>
+            <div class="duration">11:02</div>
+            <div class="play-btn">▶</div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta-top">
+              <div class="avatar" style="background:#7c3aed">MG</div>
+              <div class="card-info">
+                <p class="card-title"><a href="#">Singer Hits Note That Shatters 4 Wine Glasses</a></p>
+                <div class="card-sub"><span>MusicGuru</span><br/>45M views</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="thumb">
+            <div class="thumb-bg" style="background:linear-gradient(135deg,#059669,#34d399)"></div>
+            <div class="duration">6:31</div>
+            <div class="play-btn">▶</div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta-top">
+              <div class="avatar" style="background:#059669">NW</div>
+              <div class="card-info">
+                <p class="card-title"><a href="#">Wild Bear Walks Into Grocery Store, Acts Normal</a></p>
+                <div class="card-sub"><span>NatureWatch</span><br/>38M views</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="thumb">
+            <div class="thumb-bg" style="background:linear-gradient(135deg,#dc2626,#ea580c)"></div>
+            <div class="duration">7:48</div>
+            <div class="play-btn">▶</div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta-top">
+              <div class="avatar" style="background:#dc2626">GL</div>
+              <div class="card-info">
+                <p class="card-title"><a href="#">Grandma Discovers GTA for the First Time</a></p>
+                <div class="card-sub"><span>GamingLOL</span><br/>29M views</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="thumb">
+            <div class="thumb-bg" style="background:linear-gradient(135deg,#0284c7,#0891b2)"></div>
+            <div class="duration">3:15</div>
+            <div class="play-btn">▶</div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta-top">
+              <div class="avatar" style="background:#0284c7">SC</div>
+              <div class="card-info">
+                <p class="card-title"><a href="#">Stranger Pays Off Family's Mortgage on Hidden Camera</a></p>
+                <div class="card-sub"><span>SecretCam</span><br/>52M views</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="thumb">
+            <div class="thumb-bg" style="background:linear-gradient(135deg,#d97706,#65a30d)"></div>
+            <div class="duration">14:22</div>
+            <div class="play-btn">▶</div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta-top">
+              <div class="avatar" style="background:#d97706">TF</div>
+              <div class="card-info">
+                <p class="card-title"><a href="#">Toddler's Golf Swing Goes Unbelievably Viral</a></p>
+                <div class="card-sub"><span>TinyFamous</span><br/>17M views</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="thumb">
+            <div class="thumb-bg" style="background:linear-gradient(135deg,#6d28d9,#2563eb)"></div>
+            <div class="duration">8:59</div>
+            <div class="play-btn">▶</div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta-top">
+              <div class="avatar" style="background:#6d28d9">SS</div>
+              <div class="card-info">
+                <p class="card-title"><a href="#">NASA's New Space Footage Has People Questioning Reality</a></p>
+                <div class="card-sub"><span>SpaceScope</span><br/>41M views</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CATEGORIES ────────────────────────────────────────────── -->
+<section class="section" id="categories">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Browse Categories</h2>
+    </div>
+    <div class="cat-grid">
+      <a href="#" class="cat-chip">🎵 Music</a>
+      <a href="#" class="cat-chip">😂 Comedy</a>
+      <a href="#" class="cat-chip">⚽ Sports</a>
+      <a href="#" class="cat-chip">📰 News</a>
+      <a href="#" class="cat-chip">🎮 Gaming</a>
+      <a href="#" class="cat-chip">🍳 Cooking</a>
+      <a href="#" class="cat-chip">✈️ Travel</a>
+      <a href="#" class="cat-chip">🔬 Science</a>
+      <a href="#" class="cat-chip">🐾 Animals</a>
+      <a href="#" class="cat-chip">🔧 DIY</a>
+      <a href="#" class="cat-chip">👗 Fashion</a>
+      <a href="#" class="cat-chip">💻 Tech</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── FRESH UPLOADS ──────────────────────────────────────────── -->
+<section class="section" id="fresh" style="background:var(--bg2)">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">⚡ Fresh Uploads</h2>
+      <a href="#" class="view-all">View All</a>
+    </div>
+    <div class="with-sidebar">
+      <div>
+        <div class="grid-fresh" id="freshGrid">
+
+          <div class="card" data-title="Cat Jumps Into Open Laptop During Zoom Call">
+            <div class="thumb">
+              <div class="thumb-bg" style="background:linear-gradient(135deg,#f472b6,#fb7185)"></div>
+              <div class="duration">0:58</div>
+              <div class="play-btn">▶</div>
+            </div>
+            <div class="card-body">
+              <div class="card-meta-top">
+                <div class="avatar" style="background:#f472b6">CF</div>
+                <div class="card-info">
+                  <p class="card-title"><a href="#">Cat Jumps Into Open Laptop During Zoom Call</a></p>
+                  <div class="card-sub"><span>CatFails</span><br/>820K views · 1 hr ago</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" data-title="Street Performer Makes $4,000 in 30 Minutes in NYC">
+            <div class="thumb">
+              <div class="thumb-bg" style="background:linear-gradient(135deg,#fbbf24,#f97316)"></div>
+              <div class="duration">12:44</div>
+              <div class="play-btn">▶</div>
+            </div>
+            <div class="card-body">
+              <div class="card-meta-top">
+                <div class="avatar" style="background:#fbbf24">US</div>
+                <div class="card-info">
+                  <p class="card-title"><a href="#">Street Performer Makes $4,000 in 30 Minutes in NYC</a></p>
+                  <div class="card-sub"><span>UrbanStage</span><br/>2.4M views · 3 hrs ago</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" data-title="10-Year-Old Codes App That Goes #1 on App Store">
+            <div class="thumb">
+              <div class="thumb-bg" style="background:linear-gradient(135deg,#34d399,#06b6d4)"></div>
+              <div class="duration">8:17</div>
+              <div class="play-btn">▶</div>
+            </div>
+            <div class="card-body">
+              <div class="card-meta-top">
+                <div class="avatar" style="background:#34d399">YC</div>
+                <div class="card-info">
+                  <p class="card-title"><a href="#">10-Year-Old Codes App That Goes #1 on App Store</a></p>
+                  <div class="card-sub"><span>YoungCoders</span><br/>1.9M views · 5 hrs ago</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" data-title="Couple Finds $200K in Walls During Home Renovation">
+            <div class="thumb">
+              <div class="thumb-bg" style="background:linear-gradient(135deg,#a78bfa,#7c3aed)"></div>
+              <div class="duration">16:02</div>
+              <div class="play-btn">▶</div>
+            </div>
+            <div class="card-body">
+              <div class="card-meta-top">
+                <div class="avatar" style="background:#a78bfa">RR</div>
+                <div class="card-info">
+                  <p class="card-title"><a href="#">Couple Finds $200K in Walls During Home Renovation</a></p>
+                  <div class="card-sub"><span>RenovationReel</span><br/>5.7M views · 6 hrs ago</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" data-title="Truck Driver Rescues Puppy Stuck on Highway Bridge">
+            <div class="thumb">
+              <div class="thumb-bg" style="background:linear-gradient(135deg,#2dd4bf,#0ea5e9)"></div>
+              <div class="duration">4:01</div>
+              <div class="play-btn">▶</div>
+            </div>
+            <div class="card-body">
+              <div class="card-meta-top">
+                <div class="avatar" style="background:#2dd4bf">GH</div>
+                <div class="card-info">
+                  <p class="card-title"><a href="#">Truck Driver Rescues Puppy Stuck on Highway Bridge</a></p>
+                  <div class="card-sub"><span>GoodHumans</span><br/>3.3M views · 8 hrs ago</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" data-title="Magician Pulls Off Card Trick That Breaks the Internet">
+            <div class="thumb">
+              <div class="thumb-bg" style="background:linear-gradient(135deg,#1e293b,#475569)"></div>
+              <div class="duration">6:29</div>
+              <div class="play-btn">▶</div>
+            </div>
+            <div class="card-body">
+              <div class="card-meta-top">
+                <div class="avatar" style="background:#475569">MM</div>
+                <div class="card-info">
+                  <p class="card-title"><a href="#">Magician Pulls Off Card Trick That Breaks the Internet</a></p>
+                  <div class="card-sub"><span>MindMagic</span><br/>9.1M views · 10 hrs ago</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" data-title="Baby Panda Meets Its Mom for the First Time">
+            <div class="thumb">
+              <div class="thumb-bg" style="background:linear-gradient(135deg,#86efac,#4ade80)"></div>
+              <div class="duration">3:33</div>
+              <div class="play-btn">▶</div>
+            </div>
+            <div class="card-body">
+              <div class="card-meta-top">
+                <div class="avatar" style="background:#4ade80">ZL</div>
+                <div class="card-info">
+                  <p class="card-title"><a href="#">Baby Panda Meets Its Mom for the First Time</a></p>
+                  <div class="card-sub"><span>ZooLife</span><br/>18M views · 11 hrs ago</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" data-title="Stand-Up Comic Roasts Heckler So Hard Crowd Cries">
+            <div class="thumb">
+              <div class="thumb-bg" style="background:linear-gradient(135deg,#fde68a,#fca5a5)"></div>
+              <div class="duration">7:54</div>
+              <div class="play-btn">▶</div>
+            </div>
+            <div class="card-body">
+              <div class="card-meta-top">
+                <div class="avatar" style="background:#fca5a5">LC</div>
+                <div class="card-info">
+                  <p class="card-title"><a href="#">Stand-Up Comic Roasts Heckler So Hard Crowd Cries</a></p>
+                  <div class="card-sub"><span>LaughClub</span><br/>11.4M views · 12 hrs ago</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="load-more-wrap">
+          <button class="btn-load" id="loadMore">⬇ Load More Videos</button>
+        </div>
+      </div>
+      <!-- Sidebar Ad -->
+      <div class="sidebar-ad">
+        <div class="ad-zone ad-zone-rectangle" style="position:sticky;top:74px">Advertisement</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── NEWSLETTER ────────────────────────────────────────────── -->
+<section id="newsletter">
+  <div class="container newsletter-inner">
+    <h2>Never Miss a Viral Moment</h2>
+    <p>Get the top 5 trending clips delivered to your inbox every morning.</p>
+    <form class="email-form" onsubmit="return false">
+      <input type="email" placeholder="Your email address" aria-label="Email address"/>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<!-- ── FOOTER ────────────────────────────────────────────────── -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="#trending">Trending</a>
+        <a href="#most-watched">Most Watched</a>
+        <a href="#fresh">Fresh Uploads</a>
+        <a href="#categories">All Categories</a>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="#">Music</a>
+        <a href="#">Comedy</a>
+        <a href="#">Sports</a>
+        <a href="#">Gaming</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#">About Us</a>
+        <a href="#">Advertise</a>
+        <a href="#">Submit a Clip</a>
+        <a href="#">Press</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Cookie Settings</a>
+        <a href="#">DMCA</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 ClipWave. All rights reserved.</p>
+      <p>Made for viral video lovers worldwide.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ── DARK MODE ────────────────────────────────────────────────
+const html = document.documentElement;
+const darkBtn = document.getElementById('darkToggle');
+if(localStorage.getItem('cw-dark')==='1') html.classList.add('dark');
+function updateDarkIcon(){ darkBtn.textContent = html.classList.contains('dark') ? '☀️' : '🌙'; }
+updateDarkIcon();
+darkBtn.addEventListener('click',()=>{
+  html.classList.toggle('dark');
+  localStorage.setItem('cw-dark', html.classList.contains('dark') ? '1' : '0');
+  updateDarkIcon();
+});
+
+// ── MOBILE MENU ──────────────────────────────────────────────
+const menuBtn = document.getElementById('menuToggle');
+const mobileMenu = document.getElementById('mobileMenu');
+menuBtn.addEventListener('click',()=>{ mobileMenu.classList.toggle('open'); });
+mobileMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mobileMenu.classList.remove('open')));
+
+// ── SMOOTH SCROLL ────────────────────────────────────────────
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const id = a.getAttribute('href').slice(1);
+    const el = document.getElementById(id);
+    if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth'}); }
+  });
+});
+
+// ── SEARCH / FILTER ──────────────────────────────────────────
+const searchInput = document.getElementById('searchInput');
+const allCards = document.querySelectorAll('#trendingGrid .card, #freshGrid .card');
+searchInput.addEventListener('input',()=>{
+  const q = searchInput.value.toLowerCase().trim();
+  allCards.forEach(card=>{
+    const title = (card.dataset.title||'').toLowerCase();
+    card.hidden = q.length > 0 && !title.includes(q);
+  });
+});
+document.getElementById('searchToggle').addEventListener('click',()=>{
+  searchInput.focus();
+  searchInput.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+// ── LOAD MORE ────────────────────────────────────────────────
+const extraCards = [
+  { title:"Woman Runs First Marathon at Age 82 and Finishes Strong", ch:"InspireMore", views:"4.8M", age:"13 hrs ago", dur:"5:12", grad:"linear-gradient(135deg,#fb923c,#f43f5e)", av:"IM", avc:"#fb923c" },
+  { title:"Pro Gamer Wins Tournament With Controller Held Sideways", ch:"EsportsExtra", views:"7.2M", age:"14 hrs ago", dur:"9:44", grad:"linear-gradient(135deg,#818cf8,#34d399)", av:"EE", avc:"#818cf8" },
+  { title:"Dad Makes Daughter's Prom Dress Out of Duct Tape", ch:"CreativeDads", views:"6.1M", age:"15 hrs ago", dur:"11:30", grad:"linear-gradient(135deg,#f9a8d4,#c4b5fd)", av:"CD", avc:"#f9a8d4" },
+  { title:"Fisherman Accidentally Catches 400lb Marlin on Tiny Rod", ch:"WeekendCast", views:"3.3M", age:"16 hrs ago", dur:"7:06", grad:"linear-gradient(135deg,#67e8f9,#3b82f6)", av:"WC", avc:"#67e8f9" },
+];
+const loadBtn = document.getElementById('loadMore');
+let loaded = false;
+loadBtn.addEventListener('click',()=>{
+  if(loaded){ loadBtn.style.display='none'; return; }
+  const grid = document.getElementById('freshGrid');
+  extraCards.forEach(c=>{
+    const el = document.createElement('div');
+    el.className='card';
+    el.dataset.title = c.title;
+    el.innerHTML=`
+      <div class="thumb">
+        <div class="thumb-bg" style="background:${c.grad}"></div>
+        <div class="duration">${c.dur}</div>
+        <div class="play-btn">▶</div>
+      </div>
+      <div class="card-body">
+        <div class="card-meta-top">
+          <div class="avatar" style="background:${c.avc}">${c.av}</div>
+          <div class="card-info">
+            <p class="card-title"><a href="#">${c.title}</a></p>
+            <div class="card-sub"><span>${c.ch}</span><br/>${c.views} views · ${c.age}</div>
+          </div>
+        </div>
+      </div>`;
+    grid.appendChild(el);
+  });
+  loadBtn.textContent = '✓ All caught up!';
+  loadBtn.style.opacity = '0.5';
+  loadBtn.style.cursor = 'default';
+  loaded = true;
+});
+</script>
+</body>
+</html>
